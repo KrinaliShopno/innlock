@@ -476,7 +476,7 @@ p {
 
 @media (min-width: 1200px) {
   .container {
-    max-width: 1200px;
+    max-width: 1400px;
   }
 }
 .row {
@@ -2167,6 +2167,7 @@ p {
 }
 .blog-card__meta li a {
   display: flex;
+  font-size: 16px;
   align-items: center;
   color: inherit;
   transition: all 500ms ease;
@@ -6233,7 +6234,7 @@ body.megamenu-popup-active .mobile-nav__content {
 }
 .about-one__image__one {
   margin-bottom: 30px;
-      width: 600px;
+      width: 680px;
     /* height: 80%; */
 
 }
@@ -7958,18 +7959,17 @@ body.megamenu-popup-active .mobile-nav__content {
   position: relative;
 }
 .testimonials-one__image img {
-  width: 100%;
+  width: 80%;
   border-radius: 10px;
+   display: block;
 }
+
 @media (max-width: 1199px) {
   .testimonials-one__image-col {
     display: none;
   }
 }
-.testimonials-one__image img {
-  width: 100%;
-  display: block;
-}
+
 .testimonials-one .sec-title {
   padding-left: 51px;
 }
@@ -10048,8 +10048,8 @@ li:hover .sidebar__comments__icon::after {
 }
 
 .product-home {
-  padding-top: 115px;
-  padding-bottom: 120px;
+  padding-top: 80px;
+  padding-bottom: 90px;
   position: relative;
   background-color: var(--floens-black2, #2B1E16);
 }
@@ -13225,6 +13225,11 @@ li:hover .sidebar__comments__icon::after {
 .service-card {
   position: relative;
   padding: 30px;
+}
+.service-card:hover {
+    position: relative;
+    padding: 30px;
+    height: 470px;
 }
 .service-card::before, .service-card::after {
   content: "";
